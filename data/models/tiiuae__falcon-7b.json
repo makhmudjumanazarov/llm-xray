@@ -11,8 +11,8 @@
   "paramsB": 7.22,
   "dtype": "bfloat16",
   "stats": {
-    "downloads": 131198,
-    "likes": 1118,
+    "downloads": 129838,
+    "likes": 1108,
     "lastModified": "2024-10-12T13:20:18.000Z",
     "benchmarks": {
       "mmlu": 27.8,
@@ -61,5 +61,5 @@
     "configUrl": "https://huggingface.co/tiiuae/falcon-7b/blob/main/config.json",
     "gated": false
   },
-  "generatedAt": "2026-12-02T09:41:08.367Z"
+  "generatedAt": "2026-12-03T14:02:48.010Z"
 }
