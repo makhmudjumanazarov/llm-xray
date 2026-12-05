@@ -1,0 +1,104 @@
+{
+  "id": "ibm-granite/granite-4.0-h-micro",
+  "slug": "ibm-granite__granite-4.0-h-micro",
+  "name": "granite-4.0-h-micro",
+  "family": "granitemoehybrid",
+  "architecture": "GraniteMoeHybridForCausalLM",
+  "license": "apache-2.0",
+  "modalities": [
+    "text"
+  ],
+  "paramsB": 3.19,
+  "dtype": "bfloat16",
+  "stats": {
+    "downloads": 42182,
+    "likes": 148,
+    "lastModified": "2025-11-03T19:41:11.000Z",
+    "benchmarks": {}
+  },
+  "text": {
+    "hiddenSize": 2048,
+    "numLayers": 40,
+    "numHeads": 32,
+    "numKVHeads": 8,
+    "headDim": 64,
+    "intermediateSize": 8192,
+    "vocabSize": 100352,
+    "contextLen": 131072,
+    "activation": "silu",
+    "normType": "rmsnorm",
+    "attentionType": "gqa",
+    "rope": {
+      "theta": 10000
+    },
+    "layerTypes": [
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "attention",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "attention",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "attention",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba",
+      "attention",
+      "mamba",
+      "mamba",
+      "mamba",
+      "mamba"
+    ]
+  },
+  "blockOps": [
+    {
+      "kind": "norm",
+      "id": "input_norm"
+    },
+    {
+      "kind": "attention",
+      "id": "self_attn"
+    },
+    {
+      "kind": "norm",
+      "id": "post_attn_norm"
+    },
+    {
+      "kind": "mlp",
+      "id": "mlp"
+    },
+    {
+      "kind": "residual",
+      "id": "residual"
+    }
+  ],
+  "source": {
+    "configUrl": "https://huggingface.co/ibm-granite/granite-4.0-h-micro/blob/main/config.json",
+    "gated": false
+  },
+  "generatedAt": "2026-12-05T05:01:03.417Z"
+}
