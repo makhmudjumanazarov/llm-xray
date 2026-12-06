@@ -12,7 +12,7 @@
   "dtype": "bfloat16",
   "stats": {
     "downloads": 3695984,
-    "likes": 8267,
+    "likes": 8270,
     "lastModified": "2024-09-25T17:00:57.000Z",
     "benchmarks": {
       "mmlu": 68,
@@ -80,5 +80,5 @@
     "gated": true,
     "note": "gated upstream; metadata via ungated mirror"
   },
-  "generatedAt": "2026-12-05T23:35:02.805Z"
+  "generatedAt": "2026-12-06T04:42:07.281Z"
 }
