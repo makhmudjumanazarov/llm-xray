@@ -12,7 +12,7 @@
   "dtype": "bfloat16",
   "stats": {
     "downloads": 294113,
-    "likes": 4700,
+    "likes": 4703,
     "lastModified": "2026-11-24T08:18:29.000Z",
     "benchmarks": {
       "mmlu": 70.6,
@@ -75,5 +75,5 @@
     "configUrl": "https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1/blob/main/config.json",
     "gated": false
   },
-  "generatedAt": "2026-12-06T23:43:31.917Z"
+  "generatedAt": "2026-12-07T04:59:49.725Z"
 }
