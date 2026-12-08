@@ -1,0 +1,62 @@
+{
+  "id": "tiiuae/Falcon-H1-Tiny-90M-Instruct",
+  "slug": "tiiuae__falcon-h1-tiny-90m-instruct",
+  "name": "Falcon-H1-Tiny-90M-Instruct",
+  "family": "falcon_h1",
+  "architecture": "FalconH1ForCausalLM",
+  "license": "other",
+  "modalities": [
+    "text"
+  ],
+  "paramsB": 0.09,
+  "dtype": "bfloat16",
+  "stats": {
+    "downloads": 9734,
+    "likes": 50,
+    "lastModified": "2026-01-15T19:42:57.000Z",
+    "benchmarks": {}
+  },
+  "text": {
+    "hiddenSize": 512,
+    "numLayers": 24,
+    "numHeads": 8,
+    "numKVHeads": 2,
+    "headDim": 64,
+    "intermediateSize": 768,
+    "vocabSize": 32768,
+    "contextLen": 262144,
+    "activation": "silu",
+    "normType": "rmsnorm",
+    "attentionType": "gqa",
+    "rope": {
+      "theta": 100000000000
+    }
+  },
+  "blockOps": [
+    {
+      "kind": "norm",
+      "id": "input_norm"
+    },
+    {
+      "kind": "attention",
+      "id": "self_attn"
+    },
+    {
+      "kind": "norm",
+      "id": "post_attn_norm"
+    },
+    {
+      "kind": "mlp",
+      "id": "mlp"
+    },
+    {
+      "kind": "residual",
+      "id": "residual"
+    }
+  ],
+  "source": {
+    "configUrl": "https://huggingface.co/tiiuae/Falcon-H1-Tiny-90M-Instruct/blob/main/config.json",
+    "gated": false
+  },
+  "generatedAt": "2026-12-08T17:23:14.290Z"
+}
