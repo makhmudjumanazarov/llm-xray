@@ -10,8 +10,8 @@
   ],
   "paramsB": 0.09,
   "stats": {
-    "downloads": 1282540,
-    "likes": 658,
+    "downloads": 1289856,
+    "likes": 659,
     "lastModified": "2024-02-19T11:09:53.000Z",
     "benchmarks": {}
   },
@@ -54,5 +54,5 @@
     "configUrl": "https://huggingface.co/distilbert/distilgpt2/blob/main/config.json",
     "gated": false
   },
-  "generatedAt": "2026-12-11T04:57:20.507Z"
+  "generatedAt": "2026-12-11T22:36:37.271Z"
 }
