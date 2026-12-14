@@ -1,0 +1,91 @@
+{
+  "id": "allenai/olmicro-2.7b-base",
+  "slug": "allenai__olmicro-2.7b-base",
+  "name": "olmicro-2.7b-base",
+  "family": "olmicro",
+  "architecture": "OlmicroForCausalLM",
+  "license": "apache-2.0",
+  "modalities": [
+    "text"
+  ],
+  "paramsB": 2.69,
+  "stats": {
+    "downloads": 44477,
+    "likes": 91,
+    "lastModified": "2026-11-30T10:36:34.000Z",
+    "benchmarks": {}
+  },
+  "text": {
+    "hiddenSize": 1536,
+    "numLayers": 30,
+    "numHeads": 16,
+    "numKVHeads": 8,
+    "headDim": 128,
+    "intermediateSize": 12288,
+    "vocabSize": 100352,
+    "contextLen": 65536,
+    "activation": "silu",
+    "normType": "rmsnorm",
+    "attentionType": "gqa",
+    "rope": {},
+    "layerTypes": [
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention"
+    ]
+  },
+  "blockOps": [
+    {
+      "kind": "norm",
+      "id": "input_norm"
+    },
+    {
+      "kind": "attention",
+      "id": "self_attn"
+    },
+    {
+      "kind": "norm",
+      "id": "post_attn_norm"
+    },
+    {
+      "kind": "mlp",
+      "id": "mlp"
+    },
+    {
+      "kind": "residual",
+      "id": "residual"
+    }
+  ],
+  "source": {
+    "configUrl": "https://huggingface.co/allenai/olmicro-2.7b-base/blob/main/config.json",
+    "gated": false
+  },
+  "generatedAt": "2026-12-14T23:47:16.564Z"
+}
