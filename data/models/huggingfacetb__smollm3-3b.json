@@ -11,9 +11,9 @@
   "paramsB": 3.08,
   "dtype": "bfloat16",
   "stats": {
-    "downloads": 166198,
+    "downloads": 168444,
     "likes": 1094,
-    "lastModified": "2025-09-10T12:28:11.000Z",
+    "lastModified": "2026-12-15T07:46:50.000Z",
     "benchmarks": {}
   },
   "text": {
@@ -96,5 +96,5 @@
     "configUrl": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json",
     "gated": false
   },
-  "generatedAt": "2026-06-19T07:12:58.832Z"
+  "generatedAt": "2026-12-15T17:27:09.227Z"
 }
