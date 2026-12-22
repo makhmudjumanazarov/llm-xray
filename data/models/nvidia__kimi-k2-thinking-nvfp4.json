@@ -1,0 +1,77 @@
+{
+  "id": "nvidia/Kimi-K2-Thinking-NVFP4",
+  "slug": "nvidia__kimi-k2-thinking-nvfp4",
+  "name": "Kimi-K2-Thinking-NVFP4",
+  "family": "deepseek_v3",
+  "architecture": "DeepseekV3ForCausalLM",
+  "license": "other",
+  "modalities": [
+    "text"
+  ],
+  "paramsB": 519.07,
+  "dtype": "bfloat16",
+  "stats": {
+    "downloads": 334110,
+    "likes": 37,
+    "lastModified": "2026-08-29T01:45:54.000Z",
+    "benchmarks": {}
+  },
+  "text": {
+    "hiddenSize": 7168,
+    "numLayers": 61,
+    "numHeads": 64,
+    "numKVHeads": 64,
+    "headDim": 112,
+    "intermediateSize": 18432,
+    "vocabSize": 163840,
+    "contextLen": 262144,
+    "activation": "silu",
+    "normType": "rmsnorm",
+    "attentionType": "mla",
+    "rope": {
+      "type": "yarn",
+      "theta": 50000,
+      "scaling": {
+        "beta_fast": 1,
+        "beta_slow": 1,
+        "factor": 64,
+        "mscale": 1,
+        "mscale_all_dim": 1,
+        "original_max_position_embeddings": 4096,
+        "type": "yarn"
+      }
+    },
+    "moe": {
+      "numExperts": 384,
+      "topK": 8,
+      "numSharedExperts": 1
+    }
+  },
+  "blockOps": [
+    {
+      "kind": "norm",
+      "id": "input_norm"
+    },
+    {
+      "kind": "attention",
+      "id": "self_attn"
+    },
+    {
+      "kind": "norm",
+      "id": "post_attn_norm"
+    },
+    {
+      "kind": "moe",
+      "id": "moe"
+    },
+    {
+      "kind": "residual",
+      "id": "residual"
+    }
+  ],
+  "source": {
+    "configUrl": "https://huggingface.co/nvidia/Kimi-K2-Thinking-NVFP4/blob/main/config.json",
+    "gated": false
+  },
+  "generatedAt": "2026-12-22T13:07:37.377Z"
+}
