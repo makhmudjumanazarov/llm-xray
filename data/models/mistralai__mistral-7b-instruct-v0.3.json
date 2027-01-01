@@ -11,7 +11,7 @@
   "paramsB": 7.25,
   "dtype": "bfloat16",
   "stats": {
-    "downloads": 1347986,
+    "downloads": 1300420,
     "likes": 2901,
     "lastModified": "2025-12-03T12:13:48.000Z",
     "benchmarks": {
@@ -71,5 +71,5 @@
     "configUrl": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/blob/main/config.json",
     "gated": false
   },
-  "generatedAt": "2027-01-01T04:28:55.643Z"
+  "generatedAt": "2027-01-01T14:06:50.428Z"
 }
