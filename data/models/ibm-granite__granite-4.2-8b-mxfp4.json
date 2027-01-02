@@ -1,0 +1,62 @@
+{
+  "id": "ibm-granite/granite-4.2-8b-mxfp4",
+  "slug": "ibm-granite__granite-4.2-8b-mxfp4",
+  "name": "granite-4.2-8b-mxfp4",
+  "family": "granite",
+  "architecture": "GraniteForCausalLM",
+  "license": "apache-2.0",
+  "modalities": [
+    "text"
+  ],
+  "paramsB": 5.06,
+  "dtype": "bfloat16",
+  "stats": {
+    "downloads": 39619,
+    "likes": 1,
+    "lastModified": "2026-09-02T22:03:55.000Z",
+    "benchmarks": {}
+  },
+  "text": {
+    "hiddenSize": 4096,
+    "numLayers": 40,
+    "numHeads": 32,
+    "numKVHeads": 8,
+    "headDim": 128,
+    "intermediateSize": 12800,
+    "vocabSize": 100352,
+    "contextLen": 131072,
+    "activation": "silu",
+    "normType": "rmsnorm",
+    "attentionType": "gqa",
+    "rope": {
+      "theta": 10000000
+    }
+  },
+  "blockOps": [
+    {
+      "kind": "norm",
+      "id": "input_norm"
+    },
+    {
+      "kind": "attention",
+      "id": "self_attn"
+    },
+    {
+      "kind": "norm",
+      "id": "post_attn_norm"
+    },
+    {
+      "kind": "mlp",
+      "id": "mlp"
+    },
+    {
+      "kind": "residual",
+      "id": "residual"
+    }
+  ],
+  "source": {
+    "configUrl": "https://huggingface.co/ibm-granite/granite-4.2-8b-mxfp4/blob/main/config.json",
+    "gated": false
+  },
+  "generatedAt": "2027-01-02T12:45:53.405Z"
+}

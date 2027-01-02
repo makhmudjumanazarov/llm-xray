@@ -11,7 +11,7 @@
   "paramsB": 15.71,
   "dtype": "bfloat16",
   "stats": {
-    "downloads": 83311,
+    "downloads": 82493,
     "likes": 193,
     "lastModified": "2024-06-25T08:37:17.000Z",
     "benchmarks": {
@@ -83,5 +83,5 @@
     "configUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite/blob/main/config.json",
     "gated": false
   },
-  "generatedAt": "2027-01-02T03:57:14.011Z"
+  "generatedAt": "2027-01-02T12:45:52.658Z"
 }
